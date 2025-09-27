@@ -1,0 +1,131 @@
+body{
+  background-color: #16171D;
+  font-family: 'Poppins', sans-serif;
+}
+
+i{
+  color: white;
+}
+
+#balance{
+  background-image: linear-gradient(to right, #B8D0F5, #5C90F4);
+  padding: 2em 1em 1em 2em;
+  border-radius: 10px;
+}
+
+.fa-arrow-trend-up{
+  color:  green;
+}
+
+h4{
+  color: #FFFFFF;
+}
+
+.legenda{
+  color: #F5C249;
+}
+
+.moeda{
+  background-color: #2B2B35;
+  padding: 1em 1me 1em 1em;
+  border-radius: 10px;
+}
+
+.tituloMoeda{
+  color: #FFFFFF;
+  font-size: large;
+  margin-left: 0.5em;
+}
+
+.valor{
+  margin-top: 1em;
+  color: #A7AEBF;
+  font-weight: 200;
+}
+
+.fa-ethereum{
+  margin-top: 0.3em;
+  margin-left: 0.3em;
+}
+
+.fa-bitcoin{
+  margin-top: 0.3em;
+  margin-left: 0.3em;
+  color: #F7931A;
+}
+
+.lucratividade{
+  color: green;
+}
+
+.fa-caret-up{
+  color: green;
+}
+
+.noticia{
+  background-color: #2B2B35;
+  padding: 5px 5px 5px 5px;;
+  border-radius: 10px;
+  margin-bottom: 5px;
+}
+
+.textoNoticia{
+  color: white;
+}
+
+#footer{
+  background-color: #262932;
+  position: fixed;
+  bottom: 0;
+}
+
+.itemMenu{
+  color:#787a8d
+}
+
+.itemMenu i{
+  color:#787a8d
+}
+
+.itemMenu:hover{
+  color: #F5C249;
+}
+
+.itemMenu i:hover{
+  color:#787a8d
+}
+
+.menu{
+  font-size: small;
+}
+
+
+
+
+
+#plus{
+  color: white;
+  background-color: #F5C249;
+  font-size:xx-large;
+  width: 60px;
+  height: 60px;
+  padding-top: 5px;
+  border-radius: 50%;
+  margin: auto;
+}
+
+#btc2{
+  float: right;
+  width: 20%;
+  margin-right: 30%;
+}
+
+#btc1{
+  margin-right: 0px;
+  margin-left: 10px;
+  
+}
+
+#lucro{
+  display: inline;
+}
